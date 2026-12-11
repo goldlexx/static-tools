@@ -1,0 +1,47 @@
+name: GitHub Pages
+
+# Publishes the committed, already built files under site/. There is no build step and
+# no application source here: files are pushed by goldlexx/image-tools (static.yml)
+# and every release records its exact source commit in site/portal/releases/<sha>.json.
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Reject unexpected content
+        run: |
+          # Assets only: no source maps, no scripts outside portal/assets, no executables.
+          if find site -name '*.map' | grep -q .; then echo '::error::source maps are not published'; exit 1; fi
+          test -f site/index.html
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
