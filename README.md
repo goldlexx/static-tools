@@ -7,7 +7,7 @@
 ![GitHub Pages](https://img.shields.io/badge/Hosting-GitHub%20Pages-222222?logo=github)
 ![Assets](https://img.shields.io/badge/Assets-Content--addressed-45566B)
 
-[Открыть static.goldlexx.ru](https://static.goldlexx.ru/) · [Исходный проект](https://github.com/goldlexx/image-tools)
+[Открыть static.goldlexx.ru](https://static.goldlexx.ru/) · [Исходный проект](https://github.com/goldlexx/goldlexx-tools)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 Репозиторий обслуживает статические ресурсы портала Goldlexx Tools на домене [static.goldlexx.ru](https://static.goldlexx.ru/). Здесь находятся собранные JavaScript, CSS, шрифты, лицензионные уведомления и метаданные релизов.
 
-**Исходный код приложения в этом репозитории не хранится.** Ресурсы генерируются проектом [goldlexx/image-tools](https://github.com/goldlexx/image-tools) и передаются сюда автоматизированным workflow.
+**Исходный код приложения в этом репозитории не хранится.** Ресурсы генерируются проектом [goldlexx/goldlexx-tools](https://github.com/goldlexx/goldlexx-tools) и передаются сюда автоматизированным workflow.
 
 ## Как устроено хранение
 
@@ -33,7 +33,7 @@
 
 ## Источник и публикация
 
-Workflow основного репозитория `goldlexx/image-tools` формирует ресурсы из конкретного commit SHA и отправляет их в этот репозиторий с ограниченным deploy key.
+Workflow основного репозитория `goldlexx/goldlexx-tools` формирует ресурсы из конкретного commit SHA и отправляет их в этот репозиторий с ограниченным deploy key.
 
 GitHub Pages публикует каталог `site/`. Настройки домена и DNS поддерживаются отдельно от исходного кода приложения.
 
