@@ -1,7 +1,7 @@
 name: GitHub Pages
 
 # Publishes the committed, already built files under site/. There is no build step and
-# no application source here: files are pushed by goldlexx/image-tools (static.yml)
+# no application source here: files are pushed by goldlexx/goldlexx-tools (static.yml)
 # and every release records its exact source commit in site/portal/releases/<sha>.json.
 on:
   push:
