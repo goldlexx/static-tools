@@ -1,9 +1,49 @@
-# static-tools
+<div align="center">
 
-Built, content-hashed static assets for `https://static.goldlexx.ru/` (GitHub Pages, DNS Only in Cloudflare).
+# static-tools · статические ресурсы Goldlexx Tools
 
-- No application source lives here. Files are produced by `goldlexx/image-tools` (workflow `static.yml`)
-  at an exact commit and pushed with a write-scoped deploy key.
-- `site/portal/assets`, `site/portal/fonts`, `site/portal/legal`: files named by content hash. Releases are
-  additive so Service Workers that still reference a previous release keep working.
-- `site/portal/releases/<sha>.json` records the source commit and the SHA-256 of every file of that release.
+**Хранилище сгенерированных content-hashed файлов, используемых опубликованным порталом.**
+
+![GitHub Pages](https://img.shields.io/badge/Hosting-GitHub%20Pages-222222?logo=github)
+![Assets](https://img.shields.io/badge/Assets-Content--addressed-45566B)
+
+[Открыть static.goldlexx.ru](https://static.goldlexx.ru/) · [Исходный проект](https://github.com/goldlexx/image-tools)
+
+</div>
+
+## Назначение
+
+Репозиторий обслуживает статические ресурсы портала Goldlexx Tools на домене [static.goldlexx.ru](https://static.goldlexx.ru/). Здесь находятся собранные JavaScript, CSS, шрифты, лицензионные уведомления и метаданные релизов.
+
+**Исходный код приложения в этом репозитории не хранится.** Ресурсы генерируются проектом [goldlexx/image-tools](https://github.com/goldlexx/image-tools) и передаются сюда автоматизированным workflow.
+
+## Как устроено хранение
+
+- `site/portal/assets/` — JavaScript и CSS с именами, содержащими content hash.
+- `site/portal/fonts/` — локальные шрифты и соответствующие лицензионные файлы.
+- `site/portal/legal/` — сторонние лицензионные уведомления.
+- `site/portal/releases/<sha>.json` — манифест релиза с исходным commit SHA и SHA-256 каждого файла.
+- `site/portal/shell/` — локализованные текстовые ресурсы и оболочка портала.
+
+## Почему релизы добавляются, а не перезаписываются
+
+Имена ресурсов привязаны к содержимому. Старые файлы сохраняются, чтобы Service Worker и ранее открытые версии приложения могли продолжать запрашивать ресурсы предыдущего релиза.
+
+Новый релиз добавляет новый набор файлов и манифест. Удалять старые хешированные файлы без анализа ссылок нельзя: это может нарушить работу клиентов с прежним кешем.
+
+## Источник и публикация
+
+Workflow основного репозитория `goldlexx/image-tools` формирует ресурсы из конкретного commit SHA и отправляет их в этот репозиторий с ограниченным deploy key.
+
+GitHub Pages публикует каталог `site/`. Настройки домена и DNS поддерживаются отдельно от исходного кода приложения.
+
+## Важные ограничения
+
+- Не редактируйте сгенерированные bundle-файлы вручную.
+- Не используйте этот репозиторий как место разработки приложения.
+- Не удаляйте старые релизы и хешированные ресурсы без проверки Service Worker compatibility.
+- При проверке релиза сверяйте source SHA и SHA-256 из манифеста.
+
+## Статус
+
+Технический репозиторий публикации и долговременного хранения статических ресурсов Goldlexx Tools.
