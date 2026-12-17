@@ -1,0 +1,15 @@
+{
+  "sha": "ea3d0d63998226966149b4f3d679aa17ecd6cb18",
+  "files": {
+    "portal/assets/portal-Dk3p1IPV.288e6eefc98c7a11193ecffba668f60196756881e1281ca2762dc82286305fb0.js": "288e6eefc98c7a11193ecffba668f60196756881e1281ca2762dc82286305fb0",
+    "portal/fonts/manrope-LICENSE.d826ab6583b12c26807d8716a545bdbbb672df04f48608a364ba9efdbe501c30.txt": "d826ab6583b12c26807d8716a545bdbbb672df04f48608a364ba9efdbe501c30",
+    "portal/fonts/manrope-cyrillic-wght-normal-Dvxsihut.c268b459a9329e59fecf39a17618efd44c71735532048d60b12aab76a8c14914.woff2": "c268b459a9329e59fecf39a17618efd44c71735532048d60b12aab76a8c14914",
+    "portal/fonts/manrope-latin-ext-wght-normal-Ch3YOpNY.3911b66d9f2e005a4b989223405d0e5032619c668597ba467cc76a23c8fffcfb.woff2": "3911b66d9f2e005a4b989223405d0e5032619c668597ba467cc76a23c8fffcfb",
+    "portal/fonts/manrope-latin-wght-normal-DHIcAJRg.a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972.woff2": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972",
+    "portal/assets/portal-BXj6Bhkl.3f226afb2eecd00a6055ca3f8daf3d665eab49c88aa3e42dedcdda54c264635e.css": "3f226afb2eecd00a6055ca3f8daf3d665eab49c88aa3e42dedcdda54c264635e",
+    "portal/legal/THIRD-PARTY-NOTICES.ef861814070cd3b2ec12a9dcaf09f1d781019251a8f117bf1e3484cf2d6d6bdc.txt": "ef861814070cd3b2ec12a9dcaf09f1d781019251a8f117bf1e3484cf2d6d6bdc",
+    "portal/shell/ru.3b161debe78c22028e6e7af6f44582f52a21665a4496725cf2dbd58c5ef8d123.txt": "3b161debe78c22028e6e7af6f44582f52a21665a4496725cf2dbd58c5ef8d123",
+    "portal/shell/en.8a1de7feecfada506ae017774ea5ed3b7883a89fd523c59c988c1db097403d43.txt": "8a1de7feecfada506ae017774ea5ed3b7883a89fd523c59c988c1db097403d43",
+    "portal/shell/favicon.5e61a70aaa00f271c264bf7f06dca36b592c61d3820867f05adca21c12a366af.svg": "5e61a70aaa00f271c264bf7f06dca36b592c61d3820867f05adca21c12a366af"
+  }
+}
